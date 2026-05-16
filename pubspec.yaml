@@ -1,0 +1,15 @@
+name: t_request_runner
+description: A powerful, architecture-ready DataState wrapper and ultra-responsive RequestRunner mixin for GetX with built-in optimistic UI updates.
+version: 1.0.0
+homepage: https://github.com/Taim-Amer/t_request_runner
+repository: https://github.com/Taim-Amer/t_request_runner
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  get: ^4.6.6
+  dio: ^5.4.0
